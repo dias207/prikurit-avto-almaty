@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { @apply font-sans text-graphite bg-white antialiased; }
+h1, h2, h3 { @apply font-display font-extrabold; }
+.hero-title { @apply font-display font-extrabold leading-[1.1] tracking-tight; }
+:focus-visible { outline: 3px solid #FF6B00; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3.5 text-sm font-bold uppercase tracking-wide transition-all duration-200 active:scale-[.98]; }
+.btn-accent { @apply bg-gradient-to-r from-[#FF8A00] to-[#F05A00] text-white shadow-glow hover:brightness-110; }
+.btn-wa { @apply bg-[#19D36B] text-[#06210F] hover:brightness-110; }
+.btn-ghost { @apply border border-white/20 bg-white/5 text-white hover:bg-white/10; }
+.btn-dark { @apply bg-navy text-white hover:bg-graphite; }
+.container-x { @apply mx-auto w-full max-w-6xl px-5; }
+.section { @apply py-20 md:py-28; }
+
+/* 3D и декоративная анимация */
+@keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+@keyframes spin3d { from { transform: rotateX(-20deg) rotateY(0deg); } to { transform: rotateX(-20deg) rotateY(360deg); } }
+@keyframes marquee { to { transform: translateX(-50%); } }
+.animate-floaty { animation: floaty 5s ease-in-out infinite; }
+.animate-spin3d { animation: spin3d 14s linear infinite; transform-style: preserve-3d; }
+.animate-marquee { animation: marquee 28s linear infinite; }
