@@ -23,9 +23,8 @@ export default function Hero() {
       <div className="container-x relative z-10 pb-16 pt-32 sm:pt-36 lg:pb-20">
         <motion.div initial={{ opacity: 0, y: 28 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
           <h1 className="hero-title text-[clamp(1.9rem,7.2vw,3.9rem)]">
-            Прикурить авто <span className="text-accent">24/7</span><br />
-            в Алматы<br />
-            <span className="inline-block text-[0.65em] leading-tight text-accent">Прибытие — 10 мин.</span>
+            Прикурить авто в Алматы <span className="text-accent">24/7</span><br />
+            <span className="inline-block text-[0.65em] leading-tight text-accent">Прибытие 10-15мин</span>
           </h1>
 
           <ul className="mt-8 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4" style={{ perspective: 1200 }}>

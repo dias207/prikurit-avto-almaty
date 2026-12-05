@@ -7,7 +7,6 @@ export const CONFIG = {
   phoneDisplay: '+7 (707) 785-84-83',
   phoneRaw: '+77077858483',
   whatsapp: '77077858483', // международный формат без «+»
-  siteUrl: 'https://example.kz', // TODO: ваш домен (для Schema.org)
   /** Фоновое фото для Hero. */
   heroImage,
   year: new Date().getFullYear()
